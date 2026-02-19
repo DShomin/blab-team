@@ -1,0 +1,12 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/DShomin/blab-url-extractor.git
+	branch = main
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/DShomin/blab-frontend.git
+	branch = main
+[submodule "agent"]
+	path = agent
+	url = https://github.com/DShomin/blab-autosearch.git
+	branch = main
